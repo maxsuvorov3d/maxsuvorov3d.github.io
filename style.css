@@ -1,6 +1,6 @@
 :root{
   --bg:#111215; --bg2:#17181c; --card:#1c1d22; --line:#2a2c33;
-  --text:#ecedf0; --muted:#9a9ca6; --accent:#c5f04a; --accent2:#dff79a;
+  --text:#ecedf0; --muted:#9a9ca6; --accent:#2f8cff; --accent2:#82b8ff;
   --radius:14px; --max:1280px;
 }
 *{box-sizing:border-box}
@@ -181,3 +181,6 @@ body,.lead{font-size:14px}
 .skills li,.job li{margin:0 0 6px}
 .about{padding:28px 0 clamp(12px,2vw,24px)}
 .contact{padding:28px 16px clamp(40px,5vw,56px)}
+/* electric azure accent: white text on filled elements, darker hover */
+.btn.primary,.links a.cta,.project-card:hover .count{color:#fff}
+.btn.primary:hover,.links a.cta:hover{background:#1c78ee;border-color:#1c78ee}
