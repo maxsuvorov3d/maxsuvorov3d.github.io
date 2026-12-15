@@ -131,3 +131,9 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 16px 40p
 .hero .btn{padding:7px 14px;font-size:13px}
 .hero-actions{gap:8px}
 .eyebrow{font-size:11px;letter-spacing:.07em;margin:0 0 6px}
+/* separate software tags from buttons, more air above tabs */
+@media (min-width:521px){
+  .hero-row{gap:12px 0}
+  .hero-row .tags{margin-left:28px;padding-left:28px;border-left:1px solid var(--line)}
+}
+.tabs{margin-top:clamp(32px,4vw,48px)}
