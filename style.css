@@ -139,3 +139,34 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 16px 40p
 .tabs{margin-top:clamp(32px,4vw,48px)}
 .lead,.eyebrow{text-wrap:balance}
 @media (min-width:760px){.lead span{display:block}}
+/* fixed gap between tabs and the first visible section heading */
+.work,.work:first-of-type{padding-top:28px;padding-bottom:clamp(28px,4vw,44px)}
+/* no focus box after a mouse click; keyboard focus still visible */
+.tabs button:focus:not(:focus-visible){outline:none}
+.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.section-head{align-items:flex-start}
+.section-head p{padding-top:6px}
+
+/* ===== unified type scale =====
+   Display 34–56 · H2 22–28 · H3 16 · body 15 · secondary 14 · small/UI 13 · micro 11 */
+body{font-size:15px;line-height:1.6}
+.hero h1{font-size:clamp(34px,4.6vw,56px);line-height:1.05}
+.lead{font-size:15px;line-height:1.6}
+.section-head h2,.about h2,.contact h2{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.015em;line-height:1.2}
+.section-head{align-items:flex-start;margin-bottom:18px}
+.section-head p{font-size:14px;line-height:1.55;max-width:480px;padding-top:4px}
+.card figcaption strong{font-size:15px;font-weight:700}
+.card figcaption span{font-size:13px;line-height:1.5}
+.job h3{font-size:16px}
+.job li,.skills li{font-size:14px}
+.when{font-size:13px}
+.note{font-size:13px}
+.contact p{font-size:14px}
+.brand{font-size:15px}
+.links a{font-size:13px}
+.btn{font-size:13px;padding:8px 16px}
+.hero .btn{padding:7px 14px}
+.tags li{font-size:12px;padding:5px 11px}
+.tabs button{font-size:12px;letter-spacing:.06em}
+.project-card .count{font-size:12px}
+footer{font-size:12px}
