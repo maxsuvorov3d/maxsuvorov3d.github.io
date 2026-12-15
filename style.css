@@ -127,3 +127,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 16px 40p
 .work:first-of-type{padding-top:clamp(20px,3vw,28px)}
 .section-head{margin-bottom:20px}
 @media (max-width:520px){.hero-row .tags{display:none}}
+/* smaller hero buttons and eyebrow */
+.hero .btn{padding:7px 14px;font-size:13px}
+.hero-actions{gap:8px}
+.eyebrow{font-size:11px;letter-spacing:.07em;margin:0 0 6px}
