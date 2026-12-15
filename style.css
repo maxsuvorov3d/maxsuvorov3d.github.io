@@ -137,3 +137,5 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 16px 40p
   .hero-row .tags{margin-left:28px;padding-left:28px;border-left:1px solid var(--line)}
 }
 .tabs{margin-top:clamp(32px,4vw,48px)}
+.lead,.eyebrow{text-wrap:balance}
+@media (min-width:760px){.lead span{display:block}}
