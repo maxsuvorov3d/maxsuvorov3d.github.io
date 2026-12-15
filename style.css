@@ -1,6 +1,6 @@
 :root{
   --bg:#111215; --bg2:#17181c; --card:#1c1d22; --line:#2a2c33;
-  --text:#ecedf0; --muted:#9a9ca6; --accent:#ff7a45; --accent2:#ffb38f;
+  --text:#ecedf0; --muted:#9a9ca6; --accent:#c5f04a; --accent2:#dff79a;
   --radius:14px; --max:1280px;
 }
 *{box-sizing:border-box}
