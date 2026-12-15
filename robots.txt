@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Keep studio work out of image search results
+User-agent: Googlebot-Image
+Disallow: /img/
+
+Sitemap: https://maxsuvorov3d.github.io/sitemap.xml
