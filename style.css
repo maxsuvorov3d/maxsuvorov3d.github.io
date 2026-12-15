@@ -170,3 +170,14 @@ body{font-size:15px;line-height:1.6}
 .tabs button{font-size:12px;letter-spacing:.06em}
 .project-card .count{font-size:12px}
 footer{font-size:12px}
+/* body 14, tighter rhythm between sections */
+body,.lead{font-size:14px}
+.work,.work:first-of-type{padding-bottom:clamp(12px,2vw,24px)}
+.section-head p{text-wrap:pretty}
+/* same rhythm for Experience/Skills and Contact */
+.about{padding:clamp(32px,4vw,48px) 0}
+.contact{padding:clamp(32px,4vw,48px) 16px clamp(40px,5vw,56px)}
+.about h2:not(:first-child){margin-top:28px}
+.skills li,.job li{margin:0 0 6px}
+.about{padding:28px 0 clamp(12px,2vw,24px)}
+.contact{padding:28px 16px clamp(40px,5vw,56px)}
