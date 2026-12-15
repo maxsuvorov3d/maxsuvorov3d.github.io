@@ -184,3 +184,5 @@ body,.lead{font-size:14px}
 /* electric azure accent: white text on filled elements, darker hover */
 .btn.primary,.links a.cta,.project-card:hover .count{color:#fff}
 .btn.primary:hover,.links a.cta:hover{background:#1c78ee;border-color:#1c78ee}
+/* vertical gradient on the name */
+.hero h1{background-image:linear-gradient(180deg,#f2f3f5 25%,#8d929c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-bottom:.06em;margin-bottom:calc(12px - .06em)}
