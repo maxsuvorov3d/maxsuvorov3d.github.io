@@ -1,9 +1,10 @@
 import PhotoSwipeLightbox from './vendor/photoswipe-lightbox.esm.min.js';
 
-document.querySelectorAll('.gallery').forEach((gallery) => {
+function setup(gallery, children, extra = {}) {
   const lightbox = new PhotoSwipeLightbox({
     gallery,
-    children: 'a',
+    children,
+    ...extra,
     pswpModule: () => import('./vendor/photoswipe.esm.min.js'),
     bgOpacity: 0.95,
     secondaryZoomLevel: 1,
@@ -32,6 +33,12 @@ document.querySelectorAll('.gallery').forEach((gallery) => {
     });
   });
   lightbox.init();
+  return lightbox;
+}
+document.querySelectorAll('.gallery').forEach((g) => { if (g.querySelector('a.lb')) setup(g, 'a.lb'); });
+document.querySelectorAll('.project-card').forEach((card) => {
+  const lb = setup(card.querySelector('.project-items'), 'a', { showHideAnimationType: 'fade' });
+  card.querySelector('.project-open').addEventListener('click', (e) => { e.preventDefault(); lb.loadAndOpen(0); });
 });
 
 const tabs = document.querySelectorAll('.tabs button');
