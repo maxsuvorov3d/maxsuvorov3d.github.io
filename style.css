@@ -1,0 +1,94 @@
+:root{
+  --bg:#111215; --bg2:#17181c; --card:#1c1d22; --line:#2a2c33;
+  --text:#ecedf0; --muted:#9a9ca6; --accent:#ff7a45; --accent2:#ffb38f;
+  --radius:14px; --max:1280px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:14px clamp(16px,4vw,48px);background:rgba(17,18,21,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:600;font-size:14px;white-space:nowrap;transition:.2s}
+.links a:hover{color:var(--text);background:var(--card)}
+.links a.cta{color:#111;background:var(--accent)}
+.links a.cta:hover{background:var(--accent2)}
+
+.hero{max-width:var(--max);margin:0 auto;padding:clamp(56px,10vw,120px) clamp(16px,4vw,48px) clamp(40px,6vw,72px)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
+.hero h1{font-size:clamp(44px,8vw,96px);line-height:1;letter-spacing:-.03em;margin:0 0 24px;font-weight:800}
+.lead{max-width:760px;font-size:clamp(17px,1.6vw,20px);color:#c9cad1;margin:0 0 32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;border:1px solid var(--line);
+  text-decoration:none;font-weight:700;font-size:15px;transition:.2s;word-break:break-all}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#111}
+.btn.primary:hover{background:var(--accent2);border-color:var(--accent2)}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0}
+.tags li{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);font-weight:600}
+
+main{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.work{padding:clamp(40px,6vw,72px) 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 40px;margin-bottom:28px}
+.section-head h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;line-height:1.1;margin:0}
+.section-head p{max-width:520px;margin:0;color:var(--muted)}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:clamp(14px,2vw,24px)}
+.card{margin:0;background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);border-color:#3a3d46}
+.card a{display:block;position:relative;cursor:zoom-in;background:#7c808a}
+.card img{width:100%;aspect-ratio:16/9;object-fit:contain}
+.card a::after{content:"⤢";position:absolute;right:12px;top:12px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;
+  background:rgba(0,0,0,.55);color:#fff;font-size:16px;opacity:0;transition:.2s}
+.card:hover a::after{opacity:1}
+@media (hover:none){.card a::after{opacity:.9}}
+.card figcaption{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px}
+.card figcaption strong{font-size:16px}
+.card figcaption span{color:var(--muted);font-size:14px}
+
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,5vw,72px);padding:clamp(40px,6vw,72px) 0;border-top:1px solid var(--line)}
+.about h2{font-size:22px;margin:0 0 16px}
+.about h2:not(:first-child){margin-top:32px}
+.job{padding:20px;background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:16px}
+.job h3{margin:0;font-size:18px}
+.job h3 span{color:var(--muted);font-weight:500}
+.when{margin:2px 0 10px;color:var(--accent2);font-size:14px;font-weight:600}
+.job ul{margin:0;padding-left:18px;color:#c9cad1}
+.job li{margin:4px 0}
+.skills{columns:2;column-gap:24px;padding-left:18px;margin:0;color:#c9cad1}
+.skills li{break-inside:avoid;margin:4px 0}
+.note{color:var(--muted);font-size:14px;font-style:italic;margin-top:28px}
+
+.contact{text-align:center;padding:clamp(56px,8vw,100px) 0;border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(30px,5vw,52px);letter-spacing:-.02em;margin:0 0 8px}
+.contact p{color:var(--muted);margin:0 0 28px}
+.contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 16px 40px}
+
+@media (max-width:860px){
+  .about{grid-template-columns:1fr}
+  .skills{columns:1}
+}
+@media (max-width:520px){
+  .topbar{padding:10px 16px}
+}
+
+/* lightbox caption */
+.pswp__custom-caption{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);max-width:calc(100% - 32px);
+  padding:8px 14px;border-radius:10px;background:rgba(0,0,0,.6);color:#fff;font:600 14px/1.4 "Manrope",sans-serif;text-align:center}
+
+.tabs{display:flex;gap:clamp(18px,3vw,36px);margin-top:clamp(40px,6vw,64px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{appearance:none;background:none;border:0;cursor:pointer;padding:0 0 14px;position:relative;white-space:nowrap;
+  font:700 15px/1 "Manrope",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.tabs button:hover{color:var(--text)}
+.tabs button.active{color:var(--accent)}
+.tabs button.active::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;border-radius:2px;background:var(--accent)}
+.work.hidden{display:none}
+.hero{padding-bottom:clamp(24px,4vw,40px)}
+@media (max-width:520px){.tabs{gap:16px}.tabs button{font-size:13px;letter-spacing:.04em}}
