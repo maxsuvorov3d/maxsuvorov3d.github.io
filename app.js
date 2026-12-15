@@ -9,10 +9,14 @@ document.querySelectorAll('.gallery').forEach((gallery) => {
     secondaryZoomLevel: 2,
     maxZoomLevel: 4,
     wheelToZoom: true,
-    imageClickAction: 'zoom-or-close',
-    tapAction: 'toggle-controls',
+    imageClickAction: 'zoom',
+    bgClickAction: 'close',
+    tapAction: 'close',
     doubleTapAction: 'zoom',
-    paddingFn: (viewport) => (viewport.x < 700 ? { top: 0, bottom: 56, left: 0, right: 0 } : { top: 30, bottom: 70, left: 40, right: 40 }),
+    closeOnVerticalDrag: true,
+    paddingFn: (viewport) => (viewport.x < 700
+      ? { top: 48, bottom: 64, left: 0, right: 0 }
+      : { top: 72, bottom: 96, left: 110, right: 110 }),
   });
   lightbox.on('uiRegister', () => {
     lightbox.pswp.ui.registerElement({
