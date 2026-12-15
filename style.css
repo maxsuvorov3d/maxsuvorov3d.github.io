@@ -113,3 +113,17 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 16px 40p
 .pswp--has-thumbs .pswp__custom-caption{bottom:92px}
 @media (max-width:700px){.pswp__thumbs{bottom:10px;gap:6px}.pswp__thumbs button{width:72px;height:46px}
   .pswp--has-thumbs .pswp__custom-caption{bottom:68px;font-size:12px;padding:6px 10px}}
+
+/* compact hero */
+.hero{padding:clamp(28px,4vw,48px) clamp(16px,4vw,48px) 0}
+.eyebrow{font-size:13px;margin:0 0 8px}
+.hero h1{font-size:clamp(36px,5vw,60px);margin:0 0 12px}
+.lead{font-size:clamp(15px,1.25vw,17px);max-width:860px;margin:0 0 20px}
+.hero-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.hero-actions{margin-bottom:0;gap:10px}
+.btn{padding:10px 18px}
+.tabs{margin-top:clamp(24px,3vw,32px)}
+.work{padding:clamp(28px,4vw,44px) 0}
+.work:first-of-type{padding-top:clamp(20px,3vw,28px)}
+.section-head{margin-bottom:20px}
+@media (max-width:520px){.hero-row .tags{display:none}}
