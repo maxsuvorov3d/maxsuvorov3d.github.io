@@ -187,3 +187,7 @@ body,.lead{font-size:14px}
 /* vertical gradient on the name */
 .hero h1{background-image:linear-gradient(180deg,#f2f3f5 25%,#8d929c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-bottom:.06em;margin-bottom:calc(12px - .06em)}
 .when{color:var(--accent)}
+/* large translucent M+S mark behind the hero */
+.hero{position:relative;z-index:0}
+.hero::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:calc(clamp(28px,4vw,48px) + 4px);right:calc(clamp(16px,4vw,48px) + 10px);width:63%;aspect-ratio:339.3/276.2;background:url(img/ms-watermark.svg) no-repeat right top/contain;opacity:.03}
+main{position:relative;z-index:1}
